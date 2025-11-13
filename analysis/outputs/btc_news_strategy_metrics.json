@@ -1,0 +1,22 @@
+{
+  "threshold": 1.0,
+  "transaction_cost": 0.002,
+  "trades": 7,
+  "net_return": 0.2176608688400843,
+  "max_drawdown": -0.03102143313872807,
+  "win_rate": 0.7142857142857143,
+  "avg_trade": 0.03203523168351262,
+  "sharpe": 0.8185768728134181,
+  "top_correlations": {
+    "comments_sum": -0.0999169888971639,
+    "votes_diff_sum": -0.0997451196347596,
+    "votes_diff_mean": -0.09731837570079496,
+    "article_count": -0.08162066677136336,
+    "log_views_sum": -0.08032808346183976,
+    "log_views_mean": -0.07974595655248345,
+    "hour_mean": -0.07936916743709518,
+    "sentiment_weighted": 0.06708963326647538,
+    "sentiment_sum": 0.06517985291770692,
+    "sentiment_mean": 0.06316921325936142
+  }
+}
